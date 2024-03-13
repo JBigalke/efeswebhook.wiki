@@ -14,7 +14,7 @@ jars nach /sw/jetty/lib
 
 PullRepo.java als .jar exportieren nach /ROOT/WEB-INF/lib (Z.b in Eclipse)
 
-/ROOT/WEB-INF/web.xml in servlet configuration als kind von <web-app>
+/ROOT/WEB-INF/web.xml in servlet configuration sektion
 
 `<servlet>
     <servlet-name>PullRepo</servlet-name>
@@ -24,7 +24,7 @@ PullRepo.java als .jar exportieren nach /ROOT/WEB-INF/lib (Z.b in Eclipse)
   </servlet>`
 
  
-unter <!-- URL space mapping --> 
+in URL space mapping Sektion
 
 `
   <servlet-mapping>
